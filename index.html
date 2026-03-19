@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kad Raya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="sky">
+        <div class="moon"></div>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="stars stars-far" aria-hidden="true"></div>
+      </div>
+
+      <main class="card-stage">
+        <section class="intro-copy">
+          <p class="eyebrow">Kad Raya Digital</p>
+          <h1>Selamat Hari Raya</h1>
+          <p class="tagline">
+            Pelita menyala, malam bercahaya, dan sebuah ucapan menanti untuk dibuka.
+          </p>
+        </section>
+
+        <div class="greeting-card" id="greetingCard">
+          <div class="card-depth"></div>
+
+          <div class="inner-card" aria-live="polite">
+            <button class="close-card" id="closeCard" type="button" aria-label="Tutup kad">
+              x
+            </button>
+
+            <div class="inner-glow"></div>
+
+            <div class="message-layout">
+              <p class="inner-eyebrow">Ucapan Khas</p>
+              <h2>Salam Aidilfitri</h2>
+              <p class="message-lead">
+                Di kesempatan ini, saya ingin mengucapkan Selamat Hari Raya Aidilfitri,
+                maaf zahir dan batin.
+              </p>
+              <p class="message-body">
+                Semoga Syawal kali ini membawa ketenangan, kebahagiaan, rezeki yang luas,
+                dan kasih sayang yang semakin erat buat kita semua.
+              </p>
+              <p class="message-body">
+                Jika ada salah silap tutur kata dan perbuatan, saya memohon seribu kemaafan
+                dengan hati yang ikhlas.
+              </p>
+
+              <div class="signature-block">
+                <span class="signature-line"></span>
+                <p class="signature-name">Ikhlas daripada</p>
+                <p class="signature-value">Iqbal dari keluarga Sabariah</p>
+              </div>
+
+              <p class="audio-note" id="audioNote">
+                Audio akan dimainkan bila kad dibuka. Untuk lagu sendiri, letakkan fail
+                <code>lagu-raya.mp3</code> dalam folder ini.
+              </p>
+            </div>
+          </div>
+
+          <div class="cover cover-left">
+            <div class="cover-pattern"></div>
+            <div class="cover-overlay"></div>
+            <div class="lantern lantern-left">
+              <span class="chain"></span>
+              <span class="cap top"></span>
+              <span class="frame"></span>
+              <span class="glow"></span>
+              <span class="flame"></span>
+              <span class="cap bottom"></span>
+            </div>
+            <div class="mosque mosque-left" aria-hidden="true"></div>
+          </div>
+
+          <div class="cover cover-right">
+            <div class="cover-pattern"></div>
+            <div class="cover-overlay"></div>
+            <div class="lantern lantern-right">
+              <span class="chain"></span>
+              <span class="cap top"></span>
+              <span class="frame"></span>
+              <span class="glow"></span>
+              <span class="flame"></span>
+              <span class="cap bottom"></span>
+            </div>
+            <div class="mosque mosque-right" aria-hidden="true"></div>
+          </div>
+
+          <div class="cover-center">
+            <div class="crest">1447 H</div>
+            <p class="open-copy">Tekan untuk buka ucapan raya</p>
+            <button class="open-button" id="openButton" type="button">Open</button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <audio id="rayaAudio" preload="auto" loop>
+      <source src="./lagu-raya.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
